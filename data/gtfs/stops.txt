@@ -1,0 +1,6 @@
+stop_id,stop_name,stop_lat,stop_lon
+101,Majestic,12.9767,77.5713
+102,Corp Circle,12.9667,77.5867
+103,Lalbagh,12.9496,77.5844
+104,Jayanagar,12.925,77.5938
+105,JP Nagar,12.9063,77.5855

@@ -1,0 +1,12 @@
+numpy
+pandas
+geopandas
+networkx
+osmnx
+folium
+streamlit
+tensorflow
+scikit-learn
+plotly
+matplotlib
+openpyxl
